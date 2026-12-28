@@ -1,0 +1,20 @@
+[package]
+name = "toshi-compactor"
+version = "0.1.0"
+edition.workspace = true
+rust-version.workspace = true
+license.workspace = true
+authors.workspace = true
+repository.workspace = true
+description = "Pure-Rust conversation compaction IR, range validation, mechanical invariant extraction, and anchored summary checking"
+readme = "README.md"
+keywords = ["compaction", "llm", "agent", "context", "summarization"]
+categories = ["text-processing", "algorithms"]
+include = ["src/**", "Cargo.toml", "README.md", "LICENSE-*"]
+
+[dependencies]
+serde = { workspace = true }
+serde_json = { workspace = true }
+
+[lints]
+workspace = true
